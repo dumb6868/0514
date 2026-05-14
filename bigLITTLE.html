@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes TCA {
+            0% {
+                color: yellow;
+                font-size: 100%;
+            }
+
+            25% {
+                color: blue;
+                font-size: 250%;
+            }
+            50% {
+                color: red;
+                font-size: 500%;
+            }
+
+            75% {
+                color: gray;
+                font-size: 250%;
+            }
+            100% {
+                color: yellow;
+                font-size: 100%;
+            }
+        }
+    span{
+        animation-name: TCA;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+    }
+        
+    </style>
+</head>
+<body>
+<p style="font-size: 36px;"><span>사이즈</span>가 변하는 중</p>
+</body>
+</html>
